@@ -1,7 +1,4 @@
 
-# Uninstallation
-
-To uninstall BioBASH:
 
 1. **Run the Uninstallation Script**:
    ```bash
