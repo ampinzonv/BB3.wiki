@@ -5,5 +5,20 @@
 - [Troubleshooting](https://github.com/ampinzonv/BB3/wiki/troubleshooting)
 
 ## Working with BioBash
+### Working on common fastq/fasta files
+- [Installation](Guides/Installation)
+- [Uninstallation](Guides/Uninstallation)
+
+### Working with NCBI's BLAST
+- [Installation](Guides/Installation)
+- [Uninstallation](Guides/Uninstallation)
+
+
+### Plotting
+- [Installation](Guides/Installation)
+- [Uninstallation](Guides/Uninstallation)
+
+
+### Other
 - [Installation](Guides/Installation)
 - [Uninstallation](Guides/Uninstallation)
