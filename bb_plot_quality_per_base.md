@@ -19,6 +19,8 @@ This function calculates the average quality score for each base position across
 - An ASCII chart showing vertical bars of quality scores per base position.
 - Default output is STDOUT, or you can specify a file with `--outfile`.
 
+![](https://github.com/ampinzonv/BB3/blob/main/web/bb_plot_quality_per_base.png)
+
 ---
 
 ### 🧪 Examples
