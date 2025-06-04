@@ -1,6 +1,4 @@
-Gracias por señalarlo. Aquí tienes el tutorial completo en formato Markdown, asegurándome de que **todo el contenido, incluyendo los pasos 3 al 5, esté correctamente formateado en Markdown**:
 
-```markdown
 # BioBASH Installation Guide
 
 ## Overview
