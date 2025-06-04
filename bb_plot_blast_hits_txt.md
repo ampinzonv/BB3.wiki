@@ -17,6 +17,7 @@ This function generates a plain-text graphical representation of BLAST alignment
 
 ### 📤 Output
 - ASCII-formatted chart printed to screen or saved to file.
+![](web/bb_plot_bast_hits.png)
 
 ---
 
