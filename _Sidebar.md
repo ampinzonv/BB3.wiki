@@ -7,7 +7,11 @@
 ## Working with BioBash
 ### Working on common fastq/fasta files
 - [bb_get_fasta_header](https://github.com/ampinzonv/BB3/wiki/bb_get_fasta_header)
-- [Uninstallation](Guides/Uninstallation)
+- [bb_fasta_stats](https://github.com/ampinzonv/BB3/wiki/bb_fasta_stats)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+
 
 ### Working with NCBI's BLAST
 - [Installation](Guides/Installation)
