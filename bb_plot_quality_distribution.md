@@ -18,6 +18,8 @@ This function computes the average quality score per read and groups them into b
 ### 📤 Output
 - Histogram showing how many reads fall into each average quality range.
 
+![](https://github.com/ampinzonv/BB3/blob/main/web/bb_plot_quality_distribution.png)
+
 ---
 
 ### 🧪 Examples
