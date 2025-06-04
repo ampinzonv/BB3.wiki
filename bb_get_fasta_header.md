@@ -1,52 +1,61 @@
-<h2 data-start="75" data-end="99"><code data-start="78" data-end="99">bb_get_fasta_header</code></h2>
-<p data-start="101" data-end="166">Extract FASTA headers from a file or from standard input (STDIN).</p>
-<h3 data-start="168" data-end="186">🔍 Description</h3>
-<p data-start="187" data-end="393">This function retrieves only the header lines (those starting with <code data-start="254" data-end="257">&gt;</code>) from a FASTA file. It can read from a file or from a pipeline (using <code data-start="328" data-end="331">-</code> as input), making it ideal for use in command-line workflows.</p>
-<h3 data-start="395" data-end="407">📥 Input</h3>
-<ul data-start="408" data-end="501">
-<li data-start="408" data-end="455">
-<p data-start="410" data-end="455">A FASTA file containing biological sequences.</p>
-</li>
-<li data-start="456" data-end="501">
-<p data-start="458" data-end="501">Can also read from STDIN using <code data-start="489" data-end="500">--input -</code>.</p>
-</li>
-</ul>
-<h3 data-start="503" data-end="516">📤 Output</h3>
-<ul data-start="517" data-end="638">
-<li data-start="517" data-end="567">
-<p data-start="519" data-end="567">A list of headers (each line starting with <code data-start="562" data-end="565">&gt;</code>).</p>
-</li>
-<li data-start="568" data-end="638">
-<p data-start="570" data-end="638">Output is sent to STDOUT by default, or to a file using <code data-start="626" data-end="637">--outfile</code>.</p>
-</li>
-</ul>
-<h3 data-start="640" data-end="654">🧪 Example</h3>
-<p data-start="655" data-end="683">Extract headers from a file:</p>
-<pre class="overflow-visible!" data-start="684" data-end="739"><div class="contain-inline-size rounded-md border-[0.5px] border-token-border-medium relative bg-token-sidebar-surface-primary"><div class="flex items-center text-token-text-secondary px-4 py-2 text-xs font-sans justify-between h-9 bg-token-sidebar-surface-primary dark:bg-token-main-surface-secondary select-none rounded-t-[5px]">bash</div><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-sidebar-surface-primary text-token-text-secondary dark:bg-token-main-surface-secondary flex items-center rounded-sm px-2 font-sans text-xs"><button class="flex gap-1 items-center select-none py-1" aria-label="Copy"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-sm"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg>Copy code</button></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-bash"><span><span>bb_get_fasta_header --input sequences.fasta
-</span></span></code></div></div></pre>
-<p data-start="741" data-end="771">Extract headers from a stream:</p>
-<pre class="overflow-visible!" data-start="772" data-end="835"><div class="contain-inline-size rounded-md border-[0.5px] border-token-border-medium relative bg-token-sidebar-surface-primary"><div class="flex items-center text-token-text-secondary px-4 py-2 text-xs font-sans justify-between h-9 bg-token-sidebar-surface-primary dark:bg-token-main-surface-secondary select-none rounded-t-[5px]">bash</div><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-sidebar-surface-primary text-token-text-secondary dark:bg-token-main-surface-secondary flex items-center rounded-sm px-2 font-sans text-xs"><button class="flex gap-1 items-center select-none py-1" aria-label="Copy"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-sm"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg>Copy code</button></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-bash"><span><span><span class="hljs-built_in">cat</span></span><span> sequences.fasta | bb_get_fasta_header --input -
-</span></span></code></div></div></pre>
-<p data-start="837" data-end="860">Save headers to a file:</p>
-<pre class="overflow-visible!" data-start="861" data-end="938"><div class="contain-inline-size rounded-md border-[0.5px] border-token-border-medium relative bg-token-sidebar-surface-primary"><div class="flex items-center text-token-text-secondary px-4 py-2 text-xs font-sans justify-between h-9 bg-token-sidebar-surface-primary dark:bg-token-main-surface-secondary select-none rounded-t-[5px]">bash</div><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-sidebar-surface-primary text-token-text-secondary dark:bg-token-main-surface-secondary flex items-center rounded-sm px-2 font-sans text-xs"><button class="flex gap-1 items-center select-none py-1" aria-label="Copy"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-sm"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg>Copy code</button></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-bash"><span><span>bb_get_fasta_header --input sequences.fasta --outfile headers.txt
-</span></span></code></div></div></pre>
-<h3 data-start="940" data-end="952">⚙️ Usage</h3>
-<pre class="overflow-visible!" data-start="953" data-end="1034"><div class="contain-inline-size rounded-md border-[0.5px] border-token-border-medium relative bg-token-sidebar-surface-primary"><div class="flex items-center text-token-text-secondary px-4 py-2 text-xs font-sans justify-between h-9 bg-token-sidebar-surface-primary dark:bg-token-main-surface-secondary select-none rounded-t-[5px]">bash</div><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-sidebar-surface-primary text-token-text-secondary dark:bg-token-main-surface-secondary flex items-center rounded-sm px-2 font-sans text-xs"><button class="flex gap-1 items-center select-none py-1" aria-label="Copy"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-sm"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg>Copy code</button></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-bash"><span><span>bb_get_fasta_header --input FILE [--outfile FILE] [--quiet] [--force]
-</span></span></code></div></div></pre>
-<h3 data-start="1036" data-end="1050">🧵 Options</h3>
-<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
-Option | Description
--- | --
---input FILE | Input FASTA file, or - to read from STDIN (required)
---outfile FILE | Path to output file (optional, default: STDOUT)
---quiet | Suppress informational log messages
---force | Overwrite output file if it exists
+# BioBASH v0.3 "Jazzy" Documentation
 
-<div class="sticky end-(--thread-content-margin) h-0 self-end select-none"><div class="absolute end-0 flex items-end"><span class="" data-state="closed"><button class="bg-token-bg-primary hover:bg-token-bg-tertiary text-token-text-secondary my-1 rounded-sm p-1 transition-opacity group-[:not(:hover):not(:focus-within)]:pointer-events-none group-[:not(:hover):not(:focus-within)]:opacity-0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-md-heavy"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg></button></span></div></div></div></div>
-<h3 data-start="1633" data-end="1645">📌 Notes</h3>
-<ul data-start="1646" data-end="1851">
-<li data-start="1646" data-end="1745">
-<p data-start="1648" data-end="1745">If running on <strong data-start="1662" data-end="1671">macOS</strong>, <code data-start="1673" data-end="1679">grep</code> behaves the same as on Linux, so no special handling is required.</p>
-</li>
-<li data-start="1746" data-end="1851">
-<p data-start="1748" data-end="1851">This function is useful when preparing lists of entries for filtering or extracting specific sequences.</p></li></ul>
+## Module: file.sh
+
+### Function: `bb_get_fasta_header`
+
+Extract FASTA headers from a file or from standard input (STDIN).
+
+---
+
+#### 🔍 Description
+This function retrieves only the header lines (those starting with `>`) from a FASTA file. It can read from a file or from a pipeline (using `-` as input), making it ideal for use in command-line workflows.
+
+#### 📥 Input
+- A FASTA file containing biological sequences.
+- Can also read from STDIN using `--input -`.
+
+#### 📤 Output
+- A list of headers (each line starting with `>`).
+- Output is sent to STDOUT by default, or to a file using `--outfile`.
+
+---
+
+#### 🧪 Examples
+
+Extract headers from a file:
+```bash
+bb_get_fasta_header --input sequences.fasta
+```
+
+Extract headers from a stream:
+```bash
+cat sequences.fasta | bb_get_fasta_header --input -
+```
+
+Save headers to a file:
+```bash
+bb_get_fasta_header --input sequences.fasta --outfile headers.txt
+```
+
+---
+
+#### ⚙️ Usage
+```bash
+bb_get_fasta_header --input FILE [--outfile FILE] [--quiet] [--force]
+```
+
+#### 🧵 Options
+
+| Option           | Description                                                                |
+|------------------|----------------------------------------------------------------------------|
+| `--input FILE`   | Input FASTA file, or `-` to read from STDIN (**required**)                 |
+| `--outfile FILE` | Path to output file (optional, default: STDOUT)                           |
+| `--quiet`        | Suppress informational log messages                                        |
+| `--force`        | Overwrite output file if it exists                                         |
+
+---
+
+#### 📌 Notes
+- If running on **macOS**, `grep` behaves the same as on Linux, so no special handling is required.
+- This function is useful when preparing lists of entries for filtering or extracting specific sequences.
