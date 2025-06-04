@@ -1,6 +1,4 @@
-# BioBASH v0.3 "Jazzy" Documentation
 
-## Module: file.sh
 
 ### Function: `bb_get_fasta_header`
 
