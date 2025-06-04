@@ -46,6 +46,9 @@ To verify that BioBASH has been installed correctly:
    
    This should display the `bb_fastq_stats` function's help message.
 
+
+![](https://github.com/ampinzonv/BB3/blob/main/web/bb_display.png)
+
 ### Displaying all BioBash functions
 All biobash programs begin with "bb_" followed by a descriptive name. So Just typ "bb_" (without quotes) in your terminal and hit twice the TAB key. You will see all available BioBash functions.
 
