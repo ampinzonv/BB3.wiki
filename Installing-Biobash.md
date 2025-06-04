@@ -4,8 +4,6 @@
 BioBASH is a library of scripts for bioinformatics tasks written in Bash. This guide details the complete installation process, from prerequisites to installation verification.
 
 ---
-## For the impatient
-
 ### Step 1: Download BioBASH
 
 The best way to get BioBash on your system is [downloading the latest release ](https://github.com/ampinzonv/BB3/releases)and unpacking.
@@ -46,7 +44,10 @@ To verify that BioBASH has been installed correctly:
    bb_fastq_stats
    ```
    
-   This should display the function's help message.
+   This should display the `bb_fastq_stats` function's help message.
+
+### Displaying all BioBash functions
+All biobash programs begin with "bb_" followed by a descriptive name. So Just typ "bb_" (without quotes) in your terminal and hit twice the TAB key. You will see all available BioBash functions.
 
 ## Detailed installation explanation
 
