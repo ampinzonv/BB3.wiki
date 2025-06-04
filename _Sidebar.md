@@ -1,7 +1,7 @@
 [BioBash Home](https://github.com/ampinzonv/BB3/wiki)
 ## Installing BioBash
 - [Installing](https://github.com/ampinzonv/BB3/wiki/Installing-Biobash)
-- [Utility](Modules/Utility)
+- [Uninstalling](https://github.com/ampinzonv/BB3/wiki/Uninstalling-BioBash)
 
 ## Guides
 - [Installation](Guides/Installation)
