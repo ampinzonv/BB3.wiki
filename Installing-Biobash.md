@@ -1,9 +1,4 @@
 
-## Overview
-
-BioBASH is a library of scripts for bioinformatics tasks written in Bash. This guide details the complete installation process, from prerequisites to installation verification.
-
----
 ### Step 1: Download BioBASH
 
 The best way to get BioBash on your system is [downloading the latest release ](https://github.com/ampinzonv/BB3/releases)and unpacking.
