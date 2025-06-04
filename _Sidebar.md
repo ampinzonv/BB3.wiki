@@ -21,15 +21,26 @@
 
 
 ### Working with NCBI's BLAST
-- [Installation](Guides/Installation)
-- [Uninstallation](Guides/Uninstallation)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
 
 
 ### Plotting
-- [Installation](Guides/Installation)
-- [Uninstallation](Guides/Uninstallation)
+- [bb_plot_blast_hits_txt](https://github.com/ampinzonv/BB3/wiki/bb_plot_blast_hits_txt)
+- [bb_plot_histogram_txt](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_plot_quality_distribution](https://github.com/ampinzonv/BB3/wiki/bb_plot_quality_distribution)
+- [bb_plot_quality_per_base](https://github.com/ampinzonv/BB3/wiki/bb_plot_quality_per_base)
+
 
 
 ### Other
-- [Installation](Guides/Installation)
-- [Uninstallation](Guides/Uninstallation)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
