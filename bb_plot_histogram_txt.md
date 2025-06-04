@@ -18,6 +18,8 @@ This function creates a plain-text horizontal bar chart. It expects two columns:
 ### 📤 Output
 - ASCII-style histogram with scaled bars.
 
+![](https://github.com/ampinzonv/BB3/blob/main/web/bb_plot_histogram.png)
+
 ---
 
 ### 🧪 Examples
