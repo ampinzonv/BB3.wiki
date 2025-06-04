@@ -1,6 +1,4 @@
 
-# BioBASH Installation Guide
-
 ## Overview
 
 BioBASH is a library of scripts for bioinformatics tasks written in Bash. This guide details the complete installation process, from prerequisites to installation verification.
@@ -9,7 +7,7 @@ BioBASH is a library of scripts for bioinformatics tasks written in Bash. This g
 
 ## Prerequisites
 
-Before installing BioBASH, ensure you have the following components installed:
+Before installing BioBASH will check you have the following components installed:
 
 - **Operating System**: Linux or macOS
 - **Bash**: Version 4.0 or higher
@@ -34,6 +32,7 @@ Clone the GitHub repository:
 git clone https://github.com/ampinzonv/BB3.git
 cd BB3
 ```
+or  [download the latest release](https://github.com/ampinzonv/BB3/releases)and unpack:
 
 #### Step 2: Run the Installation Script
 
