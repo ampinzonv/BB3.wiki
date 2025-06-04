@@ -5,8 +5,6 @@ BioBASH is a library of scripts for bioinformatics tasks written in Bash. This g
 
 ---
 ## For the impatient
-Installing BioBASH is quite easy. 
-
 
 #### Step 1: Download BioBASH
 
@@ -34,7 +32,23 @@ Follow on screen messages. It is quite easy.
 
 ---
 
-## Prerequisites
+## Installation Verification
+
+To verify that BioBASH has been installed correctly:
+
+1. **Restart your Terminal** or load the configuration:
+   ```bash
+   source ~/.bashrc  # or ~/.bash_profile on macOS
+   ```
+
+2. **Test a BioBASH Function**:
+   ```bash
+   bb_fastq_stats
+   ```
+   
+   This should display the function's help message.
+
+## Detailed installation explanation
 
 Before installing BioBASH will check you have the following components installed:
 
@@ -47,14 +61,8 @@ Before installing BioBASH will check you have the following components installed
   - `sed`
   - `grep`
 
----
 
-
-
-
-
-
-If interested these are the steps that BioBash follow during installation.
+Then it will follow these steps:
 
 1. **Environment Verification**:
    - Checks that it's running in Bash.
@@ -97,21 +105,7 @@ If interested these are the steps that BioBash follow during installation.
    - Provides instructions for loading BioBASH in the current session.
 
 
-## Installation Verification
 
-To verify that BioBASH has been installed correctly:
-
-1. **Restart your Terminal** or load the configuration:
-   ```bash
-   source ~/.bashrc  # or ~/.bash_profile on macOS
-   ```
-
-2. **Test a BioBASH Function**:
-   ```bash
-   bb_fastq_stats
-   ```
-   
-   This should display the function's help message.
 
 ---
 
