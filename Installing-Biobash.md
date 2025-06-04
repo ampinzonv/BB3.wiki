@@ -4,21 +4,9 @@
 BioBASH is a library of scripts for bioinformatics tasks written in Bash. This guide details the complete installation process, from prerequisites to installation verification.
 
 ---
+## For the impatient
+Installing BioBASH is quite easy. 
 
-## Prerequisites
-
-Before installing BioBASH will check you have the following components installed:
-
-- **Operating System**: Linux or macOS
-- **Bash**: Version 4.0 or higher
-- **Dependencies**:
-  - `blastn` (part of the BLAST+ package)
-  - `zcat`
-  - `awk`
-  - `sed`
-  - `grep`
-
----
 
 #### Step 1: Download BioBASH
 
@@ -43,6 +31,27 @@ bash biobash_install.sh
 
 #### Step 3: Installation Process
 Follow on screen messages. It is quite easy.
+---
+
+## Prerequisites
+
+Before installing BioBASH will check you have the following components installed:
+
+- **Operating System**: Linux or macOS
+- **Bash**: Version 4.0 or higher
+- **Dependencies**:
+  - `blastn` (part of the BLAST+ package)
+  - `zcat`
+  - `awk`
+  - `sed`
+  - `grep`
+
+---
+
+
+
+
+
 
 If interested these are the steps that BioBash follow during installation.
 
