@@ -20,10 +20,6 @@ Before installing BioBASH will check you have the following components installed
 
 ---
 
-## Installation Methods
-
-### 1. Installation Using the Automated Script
-
 #### Step 1: Download BioBASH
 
 The best way to get BioBash on your system is [downloading the latest release](https://github.com/ampinzonv/BB3/releases)and unpacking.
@@ -32,9 +28,12 @@ Alternatively you can Clone the GitHub repository:
 
 ```bash
 git clone https://github.com/ampinzonv/BB3.git
+```
+After unpacking you can move to the BB3 directory:
+
+```bash
 cd BB3
 ```
-
 
 #### Step 2: Run the Installation Script
 
@@ -43,8 +42,9 @@ bash biobash_install.sh
 ```
 
 #### Step 3: Installation Process
+Follow on screen messages. It is quite easy.
 
-The `biobash_install.sh` script performs the following operations:
+If interested these are the steps that BioBash follow during installation.
 
 1. **Environment Verification**:
    - Checks that it's running in Bash.
@@ -86,41 +86,6 @@ The `biobash_install.sh` script performs the following operations:
    - Reports successful installation.
    - Provides instructions for loading BioBASH in the current session.
 
----
-
-### 2. Manual Installation
-
-For manual installation, follow these steps:
-
-1. **Clone or Download the Repository**:
-   ```bash
-   git clone https://github.com/ampinzonv/BB3.git
-   ```
-
-2. **Create Installation Directory**:
-   ```bash
-   sudo mkdir -p /usr/local/bin/biobash-0.3
-   ```
-
-3. **Copy Files**:
-   ```bash
-   sudo cp BB3/*.sh /usr/local/bin/biobash-0.3/
-   ```
-
-4. **Configure Environment Variables**:
-   - Edit your `.bashrc` (Linux) or `.bash_profile` (macOS) file:
-     ```bash
-     echo '# BioBASH integration' >> ~/.bashrc
-     echo 'export BIOBASH_HOME="/usr/local/bin/biobash-0.3"' >> ~/.bashrc
-     echo 'source $BIOBASH_HOME/load_biobash.sh' >> ~/.bashrc
-     ```
-
-5. **Load the Configuration**:
-   ```bash
-   source ~/.bashrc  # or ~/.bash_profile on macOS
-   ```
-
----
 
 ## Installation Verification
 
@@ -133,7 +98,7 @@ To verify that BioBASH has been installed correctly:
 
 2. **Test a BioBASH Function**:
    ```bash
-   bb_fastq_stats --help
+   bb_fastq_stats
    ```
    
    This should display the function's help message.
