@@ -31,6 +31,7 @@ bash biobash_install.sh
 
 #### Step 3: Installation Process
 Follow on screen messages. It is quite easy.
+
 ---
 
 ## Prerequisites
