@@ -1,6 +1,7 @@
 ![](https://github.com/ampinzonv/BB3/blob/main/web/biobash_logo.png?raw=true) 
 
-This project is aimed to develop a Bioinformatics library for common tasks in the field of Computational Biology using the [BASH](https://www.gnu.org/software/bash/) programming language. It is led by [Andrés M. Pinzón](https://www.researchgate.net/profile/Andres-Pinzon-13/research) , full time professor at [Bioinformatics and Systems Biology Laboratory](https://gibbslab.github.io/) , [Institute for Genetics](https://genetica.unal.edu.co/)  - [National University of Colombia](http://unal.edu.co/)  in south America, and started as part of his 2022-2023 sabbatical leave. 
+This project aimed to develop a Bioinformatics library for common tasks in the field of Computational Biology using the [BASH](https://www.gnu.org/software/bash/) programming language. 
+It is led by [Andrés M. Pinzón](https://www.researchgate.net/profile/Andres-Pinzon-13/research) , full time professor at [Bioinformatics and Systems Biology Laboratory](https://gibbslab.github.io/) , [Institute for Genetics](https://genetica.unal.edu.co/)  - [National University of Colombia](http://unal.edu.co/)  in south America, and was developed as part of his 2022-2023 sabbatical leave. 
 
 ## Why BioBash?
 Basically [this library has been around for several years in our laboratory](https://github.com/gibbslab/biobash), as a bunch of routines programmed for common bioinformatics tasks such as dealing with FASTA headers and FQ files, as well as with manipulation of lists of genes etc.
