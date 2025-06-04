@@ -31,7 +31,7 @@
 
 ### Plotting
 - [bb_plot_blast_hits_txt](https://github.com/ampinzonv/BB3/wiki/bb_plot_blast_hits_txt)
-- [bb_plot_histogram_txt](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_plot_histogram_txt](https://github.com/ampinzonv/BB3/wiki/bb_plot_histogram_txt)
 - [bb_plot_quality_distribution](https://github.com/ampinzonv/BB3/wiki/bb_plot_quality_distribution)
 - [bb_plot_quality_per_base](https://github.com/ampinzonv/BB3/wiki/bb_plot_quality_per_base)
 
