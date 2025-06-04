@@ -40,6 +40,6 @@
 
 - BioBASH is designed to work with common biological files such as FASTA, FASTQ, and BLAST results.
 - The installation directory contains individual scripts for different functionalities.
-- All functions have built-in documentation accessible with the `--help` option.
+- All functions have built-in documentation accessible when invoking the function without any argument.
 - The `$BIOBASH_HOME` variable is crucial for proper operation - do not modify it manually.
 
