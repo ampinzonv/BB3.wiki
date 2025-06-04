@@ -26,13 +26,15 @@ Before installing BioBASH will check you have the following components installed
 
 #### Step 1: Download BioBASH
 
-Clone the GitHub repository:
+The best way to get BioBash on your system is [downloading the latest release](https://github.com/ampinzonv/BB3/releases)and unpacking.
+
+Alternatively you can Clone the GitHub repository:
 
 ```bash
 git clone https://github.com/ampinzonv/BB3.git
 cd BB3
 ```
-or  [download the latest release](https://github.com/ampinzonv/BB3/releases)and unpack:
+
 
 #### Step 2: Run the Installation Script
 
