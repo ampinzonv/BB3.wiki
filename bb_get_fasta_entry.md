@@ -1,46 +1,53 @@
-## Function: `bb_split_multiple_fasta`
+## Function: `bb_get_fasta_entry`
 
-Split a multi-FASTA file into individual FASTA files (one per entry).
+Extract one or more specific entries from a FASTA file using their IDs.
 
 ---
 
 ### 🔍 Description
-This function takes a multi-FASTA file and splits it into separate files, one for each sequence. The output files are named using the FASTA entry IDs.
+This function searches a FASTA file and returns only the entries that match the given ID(s). It can take a single ID (`--entry`) or a file with one ID per line (`--entry-file`).
 
 ### 📥 Input
-- A multi-FASTA file.
-- STDIN is supported via `--input -`.
+- FASTA file (or STDIN with `--input -`)
+- Single ID or file of IDs
 
 ### 📤 Output
-- One FASTA file per sequence in the input, saved in the specified output directory.
+- FASTA-formatted output with only the requested entries.
 
 ---
 
 ### 🧪 Examples
 
+Extract one sequence:
 ```bash
-bb_split_multiple_fasta --input sequences.fasta --outdir output/
-cat sequences.fasta | bb_split_multiple_fasta --input - --outdir output/
+bb_get_fasta_entry --input db.fasta --entry seq1
+```
+
+Extract multiple sequences:
+```bash
+bb_get_fasta_entry --input db.fasta --entry-file ids.txt
 ```
 
 ---
 
 ### ⚙️ Usage
 ```bash
-bb_split_multiple_fasta --input FILE [--outdir DIR] [--quiet] [--force]
+bb_get_fasta_entry --input FILE (--entry ID | --entry-file FILE) [--outfile FILE] [--quiet] [--force]
 ```
 
 ### 🧵 Options
 
-| Option           | Description                                                           |
-|------------------|-----------------------------------------------------------------------|
-| `--input FILE`   | Multi-FASTA file or `-` for STDIN (**required**)                      |
-| `--outdir DIR`   | Directory for output files (default: current directory)               |
-| `--quiet`        | Suppress informational messages                                       |
-| `--force`        | Overwrite existing output files                                       |
+| Option             | Description                                                       |
+|--------------------|-------------------------------------------------------------------|
+| `--input FILE`     | FASTA file or `-` for STDIN (**required**)                        |
+| `--entry ID`       | ID of a single entry to extract                                   |
+| `--entry-file FILE`| File containing IDs to extract (one per line)                     |
+| `--outfile FILE`   | Output file (default: STDOUT)                                     |
+| `--quiet`          | Suppress messages                                                 |
+| `--force`          | Overwrite output file if it exists                                |
 
 ---
 
 ### 📌 Notes
-- Output file names are generated as `<ID>.fasta` where `<ID>` is the FASTA header ID.
-- Output directory is created if it doesn't exist.
+- Either `--entry` or `--entry-file` must be provided, not both.
+- Useful for retrieving known sequences from a reference FASTA.
