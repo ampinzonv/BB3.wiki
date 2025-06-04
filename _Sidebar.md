@@ -4,8 +4,8 @@
 - [Uninstalling](https://github.com/ampinzonv/BB3/wiki/Uninstalling-BioBash)
 - [Troubleshooting](https://github.com/ampinzonv/BB3/wiki/troubleshooting)
 
-## Working with BioBash
-### Working on common fastq/fasta files
+## Documentation
+### Working on fastq/fasta files
 - [bb_get_fasta_header](https://github.com/ampinzonv/BB3/wiki/bb_get_fasta_header)
 - [bb_fasta_stats](https://github.com/ampinzonv/BB3/wiki/bb_fasta_stats)
 - [bb_fastq_stats](https://github.com/ampinzonv/BB3/wiki/bb_fastq_stats)
