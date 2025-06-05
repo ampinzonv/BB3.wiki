@@ -27,7 +27,7 @@
 - [bb_blast_best_hit](https://github.com/ampinzonv/BB3/wiki/bb_blast_best_hit)
 - [bb_blast_summary](https://github.com/ampinzonv/BB3/wiki/bb_blast_summary)
 - [bb_blast_on_the_fly](https://github.com/ampinzonv/BB3/wiki/bb_blast_on_the_fly)
-- [bb_blast_reciprocal](https://github.com/ampinzonv/BB3/wiki/bb_blast_reciprocal)
+- [bb_reciprocal_blast](https://github.com/ampinzonv/BB3/wiki/bb_reciprocal_blast)
 - [bb_guess_db_type](https://github.com/ampinzonv/BB3/wiki/bb_guess_db_type)
 
 
