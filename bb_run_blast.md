@@ -1,6 +1,8 @@
 ## Function: `bb_run_blast`
 
+
 Run a BLAST search using a query file and an existing database. Supports automatic detection of query type and validation of compatible BLAST types.
+
 
 ---
 
