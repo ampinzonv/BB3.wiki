@@ -21,12 +21,13 @@
 
 
 ### Working with NCBI's BLAST
-- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
-- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
-- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
-- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
-- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
-- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_create_blast_db](https://github.com/ampinzonv/BB3/wiki/bb_create_blast_db)
+- [bb_run_blast](https://github.com/ampinzonv/BB3/wiki/bb_run_blast)
+- [bb_blast_best_hit](https://github.com/ampinzonv/BB3/wiki/bb_blast_best_hit)
+- [bb_blast_summary](https://github.com/ampinzonv/BB3/wiki/bb_blast_summary)
+- [bb_blast_on_the_fly](https://github.com/ampinzonv/BB3/wiki/bb_blast_on_the_fly)
+- [bb_reciprocal_blast](https://github.com/ampinzonv/BB3/wiki/bb_reciprocal_blast)
+- [bb_guess_db_type](https://github.com/ampinzonv/BB3/wiki/bb_guess_db_type)
 
 
 ### Plotting
@@ -38,9 +39,4 @@
 
 
 ### Other
-- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
-- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
-- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
-- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
-- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
-- [bb_](https://github.com/ampinzonv/BB3/wiki/bb_)
+- [bb_get_list](https://github.com/ampinzonv/BB3/wiki/bb_get_list)
