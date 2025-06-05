@@ -1,7 +1,13 @@
 ## Function: `bb_fastq_stats`
 
 Generate basic statistics from a FASTQ file, with support for random subsampling.
+**WARNING:** For large fastq files bb_fastq_stats can take forever to output statistics since it does not natively subsample
+the library, meaning that will use all the sequences in your fastq file to calculate statistics.
+Our advice is to subsample the library and then calculate the statistics:
 
+`bb_fastq_subsample --input file.fq --sample_size 5 --quiet | bb_fastq_stats --input -`
+
+The command above will randomly subsample 5% of the library and then calculate statistics.
 ---
 
 ### 🔍 Description
