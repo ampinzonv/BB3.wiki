@@ -40,3 +40,4 @@
 
 ### Other
 - [bb_get_list](https://github.com/ampinzonv/BB3/wiki/bb_get_list)
+- [bb_project_setup](https://github.com/ampinzonv/BB3/wiki/bb_project_setup)
